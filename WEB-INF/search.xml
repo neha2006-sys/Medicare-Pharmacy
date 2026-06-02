@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<medicines>
+
+<!-- Pain Relief -->
+<medicine>
+<name>Paracetamol 650mg</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Aspirin 75mg</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Volini Spray</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Combiflam Tablets</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Diclofenac Gel</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Nimesulide</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Tramadol</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Baclofen</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Ibuprofen</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Naproxen</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Piroxicam</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<medicine>
+<name>Ketorolac</name>
+<page>category.jsp?cat=1</page>
+</medicine>
+
+<!-- First Aid -->
+<medicine>
+<name>Band Aid</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Antiseptic Cream</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Cotton Balls</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Dettol</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Gauze Roll</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Surgical Tape</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<medicine>
+<name>Burn Cream</name>
+<page>category.jsp?cat=2</page>
+</medicine>
+
+<!-- Cold & Cough -->
+<medicine>
+<name>Cough Syrup</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Vicks Vaporub</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Himalaya Koflet</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Cetirizine</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Cold Flu Tablets</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Sinarest</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Steam Inhaler</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<medicine>
+<name>Throat Lozenges</name>
+<page>category.jsp?cat=3</page>
+</medicine>
+
+<!-- Skin Care -->
+<medicine>
+<name>Antifungal Cream</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Moisturizer</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Acne Gel</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Sunscreen</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Aloe Vera Gel</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Hydrocortisone</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Calamine Lotion</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Eczema Cream</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<medicine>
+<name>Body Lotion</name>
+<page>category.jsp?cat=4</page>
+</medicine>
+
+<!-- Diabetes -->
+<medicine>
+<name>Metformin</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Glucometer</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Test Strips</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Insulin Syringe</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Glimepiride</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Sugar Free Powder</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Diabetes Cream</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<medicine>
+<name>Multivitamin For Diabetics</name>
+<page>category.jsp?cat=5</page>
+</medicine>
+
+<!-- Eye Care -->
+<medicine>
+<name>Eye Drops</name>
+<page>category.jsp?cat=6</page>
+</medicine>
+
+<medicine>
+<name>Lubricating Drops</name>
+<page>category.jsp?cat=6</page>
+</medicine>
+
+<medicine>
+<name>Allergy Eye Drops</name>
+<page>category.jsp?cat=6</page>
+</medicine>
+
+<medicine>
+<name>Cooling Eye Gel</name>
+<page>category.jsp?cat=6</page>
+</medicine>
+
+</medicines>

@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <id>1</id>
+        <category>1</category>
+        <name>Paracetamol 650mg</name>
+        <description>Fever &amp; Body Pain Relief</description>
+        <price>25.00</price>
+        <image>paracetamol</image>
+        <tag>Bestseller</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>2</id>
+        <category>1</category>
+        <name>Aspirin 75mg</name>
+        <description>Blood thinner &amp; Pain Relief</description>
+        <price>35.00</price>
+        <image>aspirin</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>3</id>
+        <category>1</category>
+        <name>Volini Spray 100g</name>
+        <description>Muscle Pain Relief Spray</description>
+        <price>180.00</price>
+        <image>volini</image>
+        <tag>Fast Relief</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>4</id>
+        <category>1</category>
+        <name>Combiflam Tablets</name>
+        <description>Pain &amp; Inflammation</description>
+        <price>45.00</price>
+        <image>combiflam</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>5</id>
+        <category>1</category>
+        <name>Diclofenac Gel</name>
+        <description>Joint Pain Relief Gel</description>
+        <price>65.00</price>
+        <image>diclofenac</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>6</id>
+        <category>1</category>
+        <name>Nimesulide 100mg</name>
+        <description>Pain &amp; Fever</description>
+        <price>55.00</price>
+        <image>nimesulide</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>7</id>
+        <category>1</category>
+        <name>Tramadol 50mg</name>
+        <description>Severe Pain Relief</description>
+        <price>120.00</price>
+        <image>tramadol</image>
+        <tag>Prescription</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>8</id>
+        <category>1</category>
+        <name>Baclofen 10mg</name>
+        <description>Muscle Relaxant</description>
+        <price>95.00</price>
+        <image>baclofen</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>9</id>
+        <category>1</category>
+        <name>Ibuprofen 400mg</name>
+        <description>Anti-inflammatory</description>
+        <price>40.00</price>
+        <image>ibuprofen</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>10</id>
+        <category>1</category>
+        <name>Naproxen 250mg</name>
+        <description>Arthritis Pain</description>
+        <price>85.00</price>
+        <image>naproxen</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>11</id>
+        <category>1</category>
+        <name>Piroxicam Gel</name>
+        <description>Topical Pain Relief</description>
+        <price>70.00</price>
+        <image>piroxicam</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>12</id>
+        <category>1</category>
+        <name>Ketorolac Drops</name>
+        <description>Eye Pain Relief</description>
+        <price>90.00</price>
+        <image>ketorolac</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>13</id>
+        <category>2</category>
+        <name>Band-Aid Strips</name>
+        <description>10 pcs, Waterproof</description>
+        <price>30.00</price>
+        <image>bandaid</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>14</id>
+        <category>2</category>
+        <name>Antiseptic Cream</name>
+        <description>50g, For cuts &amp; wounds</description>
+        <price>45.00</price>
+        <image>antiseptic</image>
+        <tag>Popular</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>15</id>
+        <category>2</category>
+        <name>Cotton Balls</name>
+        <description>100 pcs, Sterile</description>
+        <price>25.00</price>
+        <image>cotton</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>16</id>
+        <category>2</category>
+        <name>Dettol 100ml</name>
+        <description>Antiseptic Liquid</description>
+        <price>80.00</price>
+        <image>dettol</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>17</id>
+        <category>2</category>
+        <name>Gauze Roll</name>
+        <description>Sterile, 5m</description>
+        <price>35.00</price>
+        <image>gauze</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>18</id>
+        <category>2</category>
+        <name>Surgical Tape</name>
+        <description>1 inch, Waterproof</description>
+        <price>40.00</price>
+        <image>tape</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>19</id>
+        <category>2</category>
+        <name>Burn Cream</name>
+        <description>30g, For burns</description>
+        <price>60.00</price>
+        <image>burncream</image>
+        <tag>Emergency</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>20</id>
+        <category>3</category>
+        <name>Cough Syrup</name>
+        <description>100ml, Dry Cough</description>
+        <price>120.00</price>
+        <image>coughsyrup</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>21</id>
+        <category>3</category>
+        <name>Vicks VapoRub</name>
+        <description>50g, Chest Congestion</description>
+        <price>150.00</price>
+        <image>vicks</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>22</id>
+        <category>3</category>
+        <name>Himalaya Koflet</name>
+        <description>Herbal Cough Syrup</description>
+        <price>50.00</price>
+        <image>koflet</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>23</id>
+        <category>3</category>
+        <name>Cetirizine 10mg</name>
+        <description>10 tablets, Allergy</description>
+        <price>30.00</price>
+        <image>cetirizine</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>24</id>
+        <category>3</category>
+        <name>Cold &amp; Flu Tablets</name>
+        <description>15 tablets, Multi-symptom</description>
+        <price>85.00</price>
+        <image>coldtablets</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>25</id>
+        <category>3</category>
+        <name>Sinarest Tablets</name>
+        <description>10 tablets, Cold Relief</description>
+        <price>45.00</price>
+        <image>sinarest</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>26</id>
+        <category>3</category>
+        <name>Steam Inhaler</name>
+        <description>Electric, Portable</description>
+        <price>250.00</price>
+        <image>inhaler</image>
+        <tag>New</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>27</id>
+        <category>3</category>
+        <name>Throat Lozenges</name>
+        <description>Honey Lemon, 10 pcs</description>
+        <price>40.00</price>
+        <image>lozenges</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>28</id>
+        <category>4</category>
+        <name>Antifungal Cream</name>
+        <description>30g, For Ringworm</description>
+        <price>70.00</price>
+        <image>antifungal</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>29</id>
+        <category>4</category>
+        <name>Moisturizer</name>
+        <description>200ml, Dry Skin</description>
+        <price>120.00</price>
+        <image>moisturizer</image>
+        <tag>Hydrating</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>30</id>
+        <category>4</category>
+        <name>Acne Gel</name>
+        <description>20g, Pimple Treatment</description>
+        <price>90.00</price>
+        <image>acnegel</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>31</id>
+        <category>4</category>
+        <name>Sunscreen Lotion</name>
+        <description>SPF 50, 100ml</description>
+        <price>150.00</price>
+        <image>sunscreen</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>32</id>
+        <category>4</category>
+        <name>Aloe Vera Gel</name>
+        <description>100g, Cooling</description>
+        <price>93.00</price>
+        <image>aloevera</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    <prescription>0</prescription></product>
+    <product>
+        <id>33</id>
+        <category>4</category>
+        <name>Hydrocortisone</name>
+        <description>0.5% Cream, 15g</description>
+        <price>65.00</price>
+        <image>hydrocortisone</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>34</id>
+        <category>4</category>
+        <name>Calamine Lotion</name>
+        <description>100ml, Rash Relief</description>
+        <price>55.00</price>
+        <image>calamine</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>35</id>
+        <category>4</category>
+        <name>Eczema Cream</name>
+        <description>50g, Dry Skin</description>
+        <price>180.00</price>
+        <image>eczema</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>36</id>
+        <category>4</category>
+        <name>Body Lotion</name>
+        <description>500ml, All Skin Types</description>
+        <price>110.00</price>
+        <image>bodylotion</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>37</id>
+        <category>5</category>
+        <name>Metformin 500mg</name>
+        <description>10 tablets, Blood Sugar</description>
+        <price>40.00</price>
+                <image>metformin</image>
+        <tag>Essential</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>38</id>
+        <category>5</category>
+        <name>Glucometer</name>
+        <description>Blood Sugar Monitor</description>
+        <price>800.00</price>
+        <image>glucometer</image>
+        <tag>Device</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>39</id>
+        <category>5</category>
+        <name>Test Strips</name>
+        <description>50 strips, Universal</description>
+        <price>350.00</price>
+        <image>teststrips</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>40</id>
+        <category>5</category>
+        <name>Insulin Syringe</name>
+        <description>1ml, 10 pcs</description>
+        <price>120.00</price>
+        <image>syringe</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>41</id>
+        <category>5</category>
+        <name>Glimepiride 2mg</name>
+        <description>10 tablets</description>
+        <price>55.00</price>
+        <image>glimepiride</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>42</id>
+        <category>5</category>
+        <name>Sugar-Free Powder</name>
+        <description>100g, Sweetener</description>
+        <price>90.00</price>
+        <image>sugarfree</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>43</id>
+        <category>5</category>
+        <name>Diabetes Cream</name>
+        <description>50g, Foot Care</description>
+        <price>110.00</price>
+        <image>diabetescream</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>44</id>
+        <category>5</category>
+        <name>Multivitamin</name>
+        <description>For Diabetics, 30 tabs</description>
+        <price>160.00</price>
+        <image>diabetesvitamin</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>45</id>
+        <category>6</category>
+        <name>Eye Drops</name>
+        <description>10ml, Lubricating</description>
+        <price>50.00</price>
+        <image>eyedrops</image>
+        <tag>Cooling</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>46</id>
+        <category>6</category>
+        <name>Lubricating Drops</name>
+        <description>10ml, Dry Eyes</description>
+        <price>90.00</price>
+        <image>lubricating</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>47</id>
+        <category>6</category>
+        <name>Allergy Eye Drops</name>
+        <description>5ml, Itchy Eyes</description>
+        <price>75.00</price>
+        <image>allergyeye</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>48</id>
+        <category>6</category>
+        <name>Cooling Eye Gel</name>
+        <description>15g, Refresh</description>
+        <price>130.00</price>
+        <image>eyegel</image>
+        <tag>New</tag>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 15:51:35</created_at>
+    </product>
+    <product>
+        <id>49</id>
+        <category>1</category>
+        <name>Paracetamol</name>
+        <description/>
+        <price>25.00</price>
+        <image>paracetamol</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 19:15:47</created_at>
+    </product>
+    <product>
+        <id>50</id>
+        <category>1</category>
+        <name>Aspirin</name>
+        <description/>
+        <price>35.00</price>
+        <image>aspirin</image>
+        <tag/>
+        <stock>100</stock>
+        <discount>0</discount>
+        <created_at>2026-02-28 19:15:47</created_at>
+    </product>
+</products>

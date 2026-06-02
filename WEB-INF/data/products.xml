@@ -1,0 +1,17 @@
+<products>
+    <product>
+        <name>Paracetamol</name>
+        <price>25</price>
+        <image>paracetamol</image>
+    </product>
+    <product>
+        <name>Cough Syrup</name>
+        <price>120</price>
+        <image>cough_syrup</image>
+    </product>
+    <product>
+        <name>Vitamin C</name>
+        <price>60</price>
+        <image>vitamin_c</image>
+    </product>
+</products>
